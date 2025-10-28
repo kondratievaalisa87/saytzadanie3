@@ -1,0 +1,14 @@
+body {margin: 0px}
+a {color: #fff; font-size: 15px;}
+li {display: inline; margin-left: 30px;}
+header {background: linear-gradient(rgb(116, 15, 126), rgb(54, 41, 43)); padding: 5px; display: flex;
+justify-content: center;
+align-items: center;}
+h1 {display: flex;
+justify-content: center;
+align-items: center;}
+img {display: block;
+  margin: 0 auto;}
+p {display: flex;
+justify-content: center;
+align-items: center;}
